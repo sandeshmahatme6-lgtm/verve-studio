@@ -7,7 +7,7 @@ import { GoogleGenAI, ThinkingLevel } from '@google/genai';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const PORT = NUMBER(PROCESS .env .PORT)  ||3000;
+const PORT = Number(process .env .PORT)  ||3000;
 
 const ALLOWED_LANGUAGES = ['English', 'Hindi', 'Telugu', 'Marathi'] as const;
 const ALLOWED_FORMATS = ['Short Story', 'YouTube Script', 'Reels / Shorts Script'] as const;
