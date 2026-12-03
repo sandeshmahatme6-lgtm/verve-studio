@@ -1,0 +1,6 @@
+{
+  "name": "Verve Studio",
+  "description": "Sleek dark-mode AI Creator Studio for multilingual YouTube & Reels scripts, short stories, and instant text-to-photo generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
